@@ -1,0 +1,4 @@
+name: zmk-keyboard-keyboard70
+build:
+  settings:
+    board_root: .
